@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Góc của tôi · U-PGEON</title>
+<meta name="description" content="Hồ sơ, hạn đã lưu, review và câu hỏi của bạn trên U-PGEON.">
+<meta property="og:title" content="Góc của tôi · U-PGEON">
+<meta property="og:description" content="Hồ sơ, hạn đã lưu, review và câu hỏi của bạn trên U-PGEON.">
+<meta property="og:image" content="assets/ulis-duong.jpg">
+<meta name="theme-color" content="#1f47a8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath fill='%231f47a8' d='M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8z'/%3E%3C/svg%3E">
+</head>
+<body data-page="ca-nhan">
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pigeon" viewBox="0 0 64 48"><path fill-rule="evenodd" d="M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8zm41-17.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM21 25c7-3 15-1 20 6-8 2-15 0-20-6z"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#pigeon"/></svg>U-PGEON</a>
+  <ul class="main-links">
+    <li><a href="thong-bao.html">Thông báo</a></li>
+    <li><details><summary>Học tập</summary><ul>
+      <li><a href="hoc-phan.html">Tra cứu và review học phần</a></li>
+      <li><a href="lo-trinh.html">Lộ trình và tín chỉ</a></li>
+    </ul></details></li>
+    <li><a href="tai-lieu.html">Tài liệu</a></li>
+    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+    <li class="only-m"><a href="index.html#s-hero">Tìm kiếm</a></li>
+    <li class="only-m"><a class="account" href="dang-nhap.html">Đăng nhập</a></li>
+  </ul>
+  <form class="search nav-search" id="s-nav" role="search">
+    <label class="q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <span class="vh">Tìm trên U-PGEON</span>
+      <input type="search" placeholder="Tìm…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="s-nav-res" aria-autocomplete="list">
+      <kbd title="Nhấn / để tìm">/</kbd></label>
+    <div class="results" id="s-nav-res" role="listbox" aria-label="Kết quả tìm kiếm" hidden></div>
+  </form>
+  <a class="btn btn-blue account" href="dang-nhap.html">Đăng nhập</a>
+  <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+</header>
+<div class="due-bar" id="due-bar" hidden></div>
+
+<main id="main">
+<section class="page-head wrap" data-reveal>
+    <h1 data-r>Góc của tôi</h1>
+    <p class="lead" data-r>Hồ sơ, hạn cần nhớ, review và câu hỏi của bạn ở cùng một chỗ.</p>
+    <p class="sample" data-r>Bản thử nghiệm chưa có máy chủ: mọi thứ ở đây chỉ lưu trên trình duyệt này.</p>
+  </section>
+
+  <div class="wrap gate big-gate" id="me-gate" hidden>
+    <p>Bạn chưa đăng nhập. Đăng nhập bằng email sinh viên để lưu hạn, viết review và đặt câu hỏi.</p>
+    <a class="btn btn-blue" href="dang-nhap.html?next=ca-nhan.html">Đăng nhập</a>
+  </div>
+
+  <div class="wrap me" id="me">
+    <section class="me-card" aria-labelledby="h-profile">
+      <h2 id="h-profile">Hồ sơ</h2>
+      <p class="me-name" id="me-name"></p>
+      <p class="muted"><span id="me-email"></span> · tham gia <span id="me-joined"></span> · chưa xác minh qua email (bản thử nghiệm)</p>
+      <form class="form" id="profile-form" novalidate>
+        <label class="field"><span>Tên hiển thị</span><input name="name" autocomplete="nickname"></label>
+        <label class="check"><input type="checkbox" name="anon"> Mặc định đăng ẩn danh</label>
+        <p class="form-err" role="alert"></p>
+        <button class="btn btn-blue" type="submit">Lưu hồ sơ</button>
+      </form>
+    </section>
+
+    <section class="me-card wide" id="han" aria-labelledby="h-due">
+      <h2 id="h-due">Hạn đã lưu</h2>
+      <p class="muted">Trang nhắc ở đầu mọi trang khi còn 3 ngày. Tải file .ics để lịch điện thoại báo trước 3 ngày và 1 ngày.</p>
+      <ul class="me-list" id="due-list"></ul>
+      <button type="button" class="btn-sm" id="due-all">Tải tất cả hạn còn mở (.ics)</button>
+      <form class="form inline-form" id="due-form" novalidate>
+        <label class="field"><span>Thêm hạn riêng</span><input name="title" placeholder="Ví dụ: Nộp tiểu luận Ngữ nghĩa học"></label>
+        <label class="field"><span>Ngày</span><input name="due" type="date"></label>
+        <button class="btn btn-blue" type="submit">Thêm</button>
+        <p class="form-err" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="me-card" aria-labelledby="h-rv">
+      <h2 id="h-rv">Review của tôi</h2>
+      <ul class="me-list" id="my-reviews"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-q">
+      <h2 id="h-q">Câu hỏi của tôi</h2>
+      <ul class="me-list" id="my-questions"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-d">
+      <h2 id="h-d">Tài liệu đã gửi</h2>
+      <ul class="me-list" id="my-docs"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-data">
+      <h2 id="h-data">Dữ liệu và tài khoản</h2>
+      <p class="muted">Lịch sử tìm kiếm: <span id="my-recent"></span></p>
+      <div class="row-act">
+        <button type="button" class="btn-sm ghost" id="clear-recent">Xóa lịch sử tìm kiếm</button>
+        <button type="button" class="btn-sm ghost" id="logout">Đăng xuất</button>
+        <button type="button" class="btn-sm danger" id="wipe">Xóa toàn bộ dữ liệu</button>
+      </div>
+      <p class="note">Xem <a href="bao-mat.html">chính sách bảo mật</a> để biết U-PGEON lưu gì.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <h2>Thiếu thông tin gì? Báo cho nhóm.</h2>
+      <p>Mỗi góp ý giúp bớt một lần sinh viên phải đi hỏi khắp nơi.</p>
+      <a class="btn" href="mailto:email-cua-nhom@example.com?subject=G%C3%B3p%20%C3%BD%20U-PGEON">Gửi góp ý</a>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://ulis.vnu.edu.vn" rel="noopener" target="_blank">Website chính thức của ULIS</a></li>
+      <li><a href="huong-dan.html">Hướng dẫn sử dụng</a></li>
+      <li><a href="quy-dinh.html">Quy định cộng đồng</a></li>
+      <li><a href="bao-mat.html">Chính sách bảo mật</a></li>
+      <li><a href="mailto:email-cua-nhom@example.com?subject=B%C3%A1o%20l%E1%BB%97i%20U-PGEON">Báo lỗi</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    <p>U-PGEON là dự án do sinh viên phát triển, không phải cổng thông tin chính thức của Trường Đại học Ngoại ngữ – ĐHQGHN.</p>
+    <p>© 2026 Nhóm 21</p>
+  </div>
+  <p class="credits">Ảnh: <a href="https://commons.wikimedia.org/w/index.php?curid=87997426">Trường ĐH Ngoại ngữ – ĐHQGHN</a>, choi kwangmo, CC0; <a href="https://commons.wikimedia.org/wiki/File:Nh%C3%A0_n%E1%BB%99i_b%E1%BB%99_A1.jpg">Nhà A1</a>, Nlngchuong, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ulis.khoaphap2.JPG">Ulis.khoaphap2</a>, ULIS – VNU, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=74494260">Bandaging the leg of a carrier pigeon</a>, Nationaal Archief, CC0; <a href="https://commons.wikimedia.org/wiki/File:NPM-pigeon-post-microfilm-0_260305_10_36_1_r.jpg">Pigeon post microfilm</a>, Northeast Document Conservation Center, public domain; <a href="https://commons.wikimedia.org/wiki/File:Students_in_Hanoi_having_a_study_break.jpg">Students in Hanoi having a study break</a>, Melindapsy, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=89389166">Temple of Literature, Hanoi</a>, xiquinhosilva, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Tất cả qua Wikimedia Commons.</p>
+  <p class="wordmark" aria-hidden="true">U-PGEON</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!-- title: U-PGEON · Mọi tin ULIS gom về một chỗ | desc: U-PGEON là trang thông tin do sinh viên ULIS làm: thông báo của trường, review học phần, tài liệu và hỏi đáp, tìm trong một ô. | nav: index -->
+  <section class="hero wrap">
+    <h1>Mọi tin ULIS <span class="slot"><img src="assets/bo-cau-dua-thu.jpg" width="1920" height="1429" alt="Bàn tay cầm một chú bồ câu đưa thư"></span> gom về một chỗ.</h1>
+    <div class="hero-sub">
+      <p class="lead">U-PGEON là trang thông tin do sinh viên ULIS làm cho sinh viên ULIS: thông báo của trường, review học phần, tài liệu và hỏi đáp, tìm trong một ô.</p>
+      <form class="search" id="s-hero" role="search">
+        <label class="q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+          <span class="vh">Tìm môn học, giảng viên, thông báo</span>
+          <input type="search" placeholder="Môn học, giảng viên…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="s-hero-res" aria-autocomplete="list">
+          <kbd title="Nhấn / để tìm">/</kbd></label>
+        <div class="results" id="s-hero-res" role="listbox" aria-label="Kết quả tìm kiếm" hidden></div>
+        <div class="cats" aria-label="Lọc theo danh mục">
+          <button type="button" class="chip" data-cat="all" aria-pressed="true">Tất cả</button>
+          <button type="button" class="chip" data-cat="course" aria-pressed="false">Môn học</button>
+          <button type="button" class="chip" data-cat="teacher" aria-pressed="false">Giảng viên</button>
+          <button type="button" class="chip" data-cat="notice" aria-pressed="false">Thông báo</button>
+          <button type="button" class="chip" data-cat="doc" aria-pressed="false">Tài liệu</button>
+          <button type="button" class="chip" data-cat="scholarship" aria-pressed="false">Học bổng</button>
+          <button type="button" class="chip" data-cat="qa" aria-pressed="false">Hỏi đáp</button>
+        </div>
+        <p class="quick">Khám phá nhanh: <a href="hoc-phan.html">Review môn học</a><a href="thong-bao.html#dkhp-hk2">Đăng ký tín chỉ</a><a href="thong-bao.html#hb-kkht">Học bổng</a><a href="tai-lieu.html">Kho tài liệu</a></p>
+      </form>
+    </div>
+  </section>
+  <figure class="wrap">
+    <div class="hero-photo"><img src="assets/ulis-duong.jpg" width="1920" height="1080" alt="Con đường rợp cây trong khuôn viên Trường Đại học Ngoại ngữ, sinh viên đi bộ cạnh hàng xe máy"></div>
+    <figcaption class="cap">Đường vào khu giảng đường, Trường Đại học Ngoại ngữ – ĐHQGHN, Cầu Giấy.</figcaption>
+  </figure>
+
+  <section class="sec wrap" id="thong-bao" data-reveal>
+    <div class="grid n-head"><h2 data-r>Tin mới từ trường, luôn kèm nguồn gốc</h2></div>
+    <div class="grid n-body">
+      <figure class="n-fig" data-r>
+        <img src="assets/ban-tin-bo-cau.jpg" width="1920" height="1307" loading="lazy" alt="Bản tin in chữ nhỏ trên giấy, từng được gửi bằng bồ câu">
+        <figcaption class="cap">Bản tin gửi bằng bồ câu trong cuộc vây Paris, 1870. Đưa đúng tin đến đúng người, đúng lúc.</figcaption>
+      </figure>
+      <div class="n-list-wrap" data-r>
+        <ol class="n-list" id="latest" reversed>
+          <li class="n-row"><time datetime="2026-12-02">02/12/2026</time><div class="n-main"><a href="thong-bao.html#dkhp-hk2">Đăng ký học phần học kỳ II, năm học 2026–2027</a><span class="n-unit">Phòng Đào tạo · Đăng ký học phần</span></div></li>
+        </ol>
+        <div class="n-foot"><a class="link" href="thong-bao.html">Xem tất cả thông báo</a><span class="note">Dữ liệu mẫu để minh họa giao diện.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="hoc-phan" data-reveal>
+    <div class="grid c-wrap">
+      <div class="c-text">
+        <h2 data-r>Học môn này có nặng không?</h2>
+        <p data-r>Mỗi học phần có một trang riêng: mã môn, số tín chỉ, độ khó, khối lượng bài tập và chia sẻ của những người đã học. Điểm chỉ hiện khi môn có từ 5 đánh giá trở lên, và luôn đi kèm số người đánh giá.</p>
+        <a class="btn" href="hoc-phan.html" data-r>Tra cứu học phần</a>
+      </div>
+      <div class="c-ui" data-r>
+        <article data-ui aria-label="Ví dụ trang học phần">
+          <div class="cu-top">
+            <div><h3>Biên dịch nâng cao</h3><p class="cu-code"><span class="code">ENG3051</span> · 3 tín chỉ · Tổ Biên dịch, Khoa Anh</p></div>
+            <p class="cu-score">4,2<small>28 đánh giá</small></p>
+          </div>
+          <dl class="cu-facts">
+            <div><dt>Độ khó</dt><dd>Trung bình</dd></div>
+            <div><dt>Khối lượng bài tập</dt><dd>Khá nhiều</dd></div>
+          </dl>
+          <div class="bars" aria-label="Phân bố điểm">
+            <div><span>5</span><i><b style="width:46%"></b></i><span class="num">13</span></div>
+            <div><span>4</span><i><b style="width:32%"></b></i><span class="num">9</span></div>
+            <div><span>3</span><i><b style="width:14%"></b></i><span class="num">4</span></div>
+            <div><span>2</span><i><b style="width:7%"></b></i><span class="num">2</span></div>
+            <div><span>1</span><i><b style="width:0"></b></i><span class="num">0</span></div>
+          </div>
+          <blockquote class="cu-quote"><p>Bài dịch hàng tuần khá nặng nhưng được chữa kỹ. Nên làm bảng thuật ngữ riêng ngay từ tuần đầu.</p><span>Ẩn danh · đã xác minh · HK I 2025–2026</span></blockquote>
+        </article>
+        <p class="cap">Dữ liệu minh họa, không phải đánh giá thực tế.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec wrap" data-reveal>
+    <div class="f-head">
+      <h2 data-r>Những thứ trước giờ phải hỏi khắp nơi</h2>
+      <p class="lead" data-r>Website trường, trang khoa, nhóm lớp, tin nhắn bạn bè: khảo sát của nhóm cho thấy sinh viên đang tìm thông tin ở quá nhiều chỗ. Bốn mục dưới đây gom lại những gì hay bị hỏi đi hỏi lại.</p>
+    </div>
+
+    <div class="f-row" id="tai-lieu" data-reveal>
+      <p class="f-aside" data-r>Xếp theo khoa, ngành, môn, khóa và loại tài liệu.</p>
+      <div class="f-text">
+        <h3 data-r>Kho tài liệu</h3>
+        <p data-r>Slide, đề cương, đề thi tham khảo, tài liệu ôn tập và từ điển ngoại ngữ. Mỗi tài liệu ghi rõ người đóng góp, ngày cập nhật và nguồn. Chỉ nhận tài liệu được phép chia sẻ.</p>
+        <ul class="docs-mini" data-r>
+          <li><b>Đề cương học phần Biên dịch nâng cao</b><span>Đề cương · Ban học tập lớp QH2023 · 10/09/2026</span></li>
+          <li><b>Slide Ngữ âm học, tuần 1–6</b><span>Slide bài giảng · giảng viên cho phép chia sẻ · 02/10/2026</span></li>
+          <li><b>Đề thi tham khảo Phiên dịch 1 (2024)</b><span>Đề thi tham khảo · CLB Biên – Phiên dịch · 18/06/2026</span></li>
+        </ul>
+        <p data-r><a class="link" href="tai-lieu.html">Vào kho tài liệu</a></p>
+      </div>
+      <figure data-r><img src="assets/van-mieu.jpg" width="1920" height="1282" loading="lazy" alt="Nhà bia trong Văn Miếu – Quốc Tử Giám" style="aspect-ratio:4/5"><figcaption class="cap">Văn Miếu – Quốc Tử Giám, Hà Nội.</figcaption></figure>
+    </div>
+
+    <div class="f-row" id="lo-trinh" data-reveal>
+      <p class="f-aside" data-r>Chọn khóa, ngành, học kỳ hiện tại.</p>
+      <div class="f-text">
+        <h3 data-r>Lộ trình và tín chỉ</h3>
+        <p data-r>Nhập số tín chỉ đã tích lũy để xem mình còn bao nhiêu, và những học phần cần hoàn thành ở các kỳ tới. Hữu ích nhất cho năm nhất và năm hai.</p>
+        <div class="tracker" data-r>
+          <label for="credits">Tín chỉ đã tích lũy</label>
+          <input id="credits" type="range" min="0" max="129" value="75">
+          <div class="meter" aria-hidden="true"><i id="credits-bar"></i></div>
+          <output id="credits-out" for="credits"><b>75</b>/129 tín chỉ · đã xong 58,1% · còn 54</output>
+          <p class="note">Tổng 129 tín chỉ chỉ để minh họa, không phải chương trình đào tạo chính thức của ULIS.</p>
+        </div>
+        <p data-r><a class="link" href="lo-trinh.html">Mở lộ trình theo từng học kỳ</a></p>
+      </div>
+      <figure data-r style="width:80%"><img src="assets/ulis-a1.jpg" width="1920" height="1280" loading="lazy" alt="Tòa nhà A1 nhiều tầng của Trường Đại học Ngoại ngữ dưới trời xanh" style="aspect-ratio:3/2"><figcaption class="cap">Nhà A1, ULIS.</figcaption></figure>
+    </div>
+
+    <div class="f-row" id="hoi-dap" data-reveal>
+      <p class="f-aside" data-r>Lọc theo chủ đề. Câu trả lời hữu ích được bình chọn lên đầu.</p>
+      <div class="f-text">
+        <h3 data-r>Hỏi đáp</h3>
+        <p data-r>Đăng câu hỏi, trả lời, đánh dấu khi đã được giải đáp. Chia theo đăng ký học phần, quy chế đào tạo, kinh nghiệm học tập, học bổng và hoạt động sinh viên.</p>
+        <ul class="qa-mini" id="qa-home" data-r></ul>
+        <p data-r><a class="link" href="hoi-dap.html">Xem và đặt câu hỏi</a></p>
+      </div>
+      <figure data-r style="width:62%"><img src="assets/sinh-vien-ho-guom.jpg" width="1920" height="1280" loading="lazy" alt="Hai bạn trẻ ngồi bên Hồ Gươm, phía xa là cầu Thê Húc" style="aspect-ratio:1"><figcaption class="cap">Nghỉ giữa giờ ôn bài bên Hồ Gươm.</figcaption></figure>
+    </div>
+
+    <div class="f-row" id="nhac-han" data-reveal>
+      <p class="f-aside" data-r>Nhắc trên trang và qua lịch điện thoại.</p>
+      <div class="f-text">
+        <h3 data-r>Nhắc hạn</h3>
+        <p data-r>60,4% sinh viên trong khảo sát của nhóm từng bỏ lỡ một thông tin quan trọng. Bấm “Lưu hạn” ở thông báo đăng ký học phần, học phí, học bổng hay hoạt động: trang nhắc khi còn 3 ngày, và bạn tải được file lịch báo trước 3 ngày, 1 ngày cho điện thoại.</p>
+        <p data-r><a class="link" href="thong-bao.html">Chọn thông báo để lưu hạn</a></p>
+      </div>
+      <figure data-r><img src="assets/ulis-khoa-phap.jpg" width="1920" height="1440" loading="lazy" alt="Dãy nhà hai tầng của Khoa Pháp nhìn ra hồ nước nhỏ" style="aspect-ratio:3/2"><figcaption class="cap">Khu nhà Khoa Pháp, ULIS.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="sec-blue wrap" id="tin-cay" data-reveal>
+    <div class="trust">
+      <h2 data-r>Tin trường và review tách riêng</h2>
+      <figure class="t-fig" data-r>
+        <img src="assets/bo-cau-dua-thu.jpg" width="1920" height="1429" loading="lazy" alt="Hai người lính băng chân cho một chú bồ câu đưa thư">
+        <figcaption>Băng chân cho chú bồ câu đưa thư vừa trở về cùng thông điệp. Ảnh lưu trữ của Nationaal Archief, Hà Lan.</figcaption>
+      </figure>
+      <ul class="verbs">
+        <li data-r><b>Dẫn nguồn</b><p>Mỗi thông báo chính thức có đường dẫn về văn bản gốc của trường, kèm ngày đăng và đơn vị phát hành.</p></li>
+        <li data-r><b>Xác minh</b><p>Chỉ tài khoản dùng email sinh viên đã xác minh mới được viết review. Ẩn danh với cộng đồng, không ẩn danh với ban kiểm duyệt.</p></li>
+        <li data-r><b>Kiểm duyệt</b><p>Lọc từ ngữ xúc phạm, nút báo cáo, giới hạn đánh giá lặp lại. Không đăng thông tin cá nhân của giảng viên hay sinh viên khác.</p></li>
+        <li data-r><b>Ghi rõ</b><p>Điểm review luôn đi kèm số người đánh giá và ngày cập nhật. Một hai người chấm thì chưa đủ để thành điểm.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec wrap faq" id="faq" data-reveal>
+    <h2 data-r>Câu hỏi hay gặp</h2>
+    <div class="faq-list"><div data-r>
+      <details><summary>U-PGEON có phải website chính thức của ULIS không?</summary><p>Không. Đây là dự án do sinh viên (Nhóm 21) phát triển. Thông báo chính thức trên U-PGEON luôn dẫn về trang gốc của trường; nếu có khác biệt, văn bản của trường là căn cứ.</p></details>
+      <details><summary>Ai được viết review học phần?</summary><p>Sinh viên đã xác minh tài khoản bằng email sinh viên. Người chưa đăng nhập vẫn đọc được review, tài liệu và hỏi đáp.</p></details>
+      <details><summary>Review ẩn danh có thật sự ẩn danh không?</summary><p>Ẩn danh với cộng đồng: người đọc không thấy tên bạn. Hệ thống vẫn lưu người đăng để ban kiểm duyệt xử lý khi có báo cáo vi phạm.</p></details>
+      <details><summary>Tài liệu chia sẻ có vi phạm bản quyền không?</summary><p>Kho chỉ nhận tài liệu được phép chia sẻ, người đăng phải ghi nguồn. Khi tác giả hoặc giảng viên yêu cầu gỡ, nhóm gỡ ngay.</p></details>
+      <details><summary>Khi nào dùng được?</summary><p>Nhóm bắt đầu làm từ 08/10/2026. Bản thử nghiệm dự kiến ra mắt tháng 2/2027, ưu tiên tìm kiếm, tra cứu học phần, review, thông báo và kho tài liệu.</p></details>
+      <details><summary>Dữ liệu của tôi được lưu ở đâu?</summary><p>Ở bản thử nghiệm, tài khoản, review, câu hỏi và hạn đã lưu chỉ nằm trên trình duyệt của bạn, không gửi lên máy chủ nào. Bạn xóa được tất cả trong Góc của tôi. Chi tiết ở <a href="bao-mat.html">chính sách bảo mật</a>.</p></details>
+      <details><summary>Tôi muốn góp ý hoặc báo lỗi thì làm sao?</summary><p>Bấm “Gửi góp ý” ở cuối trang. Mọi góp ý đều được nhóm đọc và trả lời.</p></details>
+    </div></div>
+  </section>

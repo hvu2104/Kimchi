@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tra cứu học phần · U-PGEON</title>
+<meta name="description" content="Tra cứu học phần ULIS: mã môn, tín chỉ, độ khó, khối lượng học và review của sinh viên.">
+<meta property="og:title" content="Tra cứu học phần · U-PGEON">
+<meta property="og:description" content="Tra cứu học phần ULIS: mã môn, tín chỉ, độ khó, khối lượng học và review của sinh viên.">
+<meta property="og:image" content="assets/ulis-duong.jpg">
+<meta name="theme-color" content="#1f47a8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath fill='%231f47a8' d='M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8z'/%3E%3C/svg%3E">
+</head>
+<body data-page="hoc-phan">
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pigeon" viewBox="0 0 64 48"><path fill-rule="evenodd" d="M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8zm41-17.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM21 25c7-3 15-1 20 6-8 2-15 0-20-6z"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#pigeon"/></svg>U-PGEON</a>
+  <ul class="main-links">
+    <li><a href="thong-bao.html">Thông báo</a></li>
+    <li><details><summary>Học tập</summary><ul>
+      <li><a href="hoc-phan.html" aria-current="page">Tra cứu và review học phần</a></li>
+      <li><a href="lo-trinh.html">Lộ trình và tín chỉ</a></li>
+    </ul></details></li>
+    <li><a href="tai-lieu.html">Tài liệu</a></li>
+    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+    <li class="only-m"><a href="index.html#s-hero">Tìm kiếm</a></li>
+    <li class="only-m"><a class="account" href="dang-nhap.html">Đăng nhập</a></li>
+  </ul>
+  <form class="search nav-search" id="s-nav" role="search">
+    <label class="q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <span class="vh">Tìm trên U-PGEON</span>
+      <input type="search" placeholder="Tìm…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="s-nav-res" aria-autocomplete="list">
+      <kbd title="Nhấn / để tìm">/</kbd></label>
+    <div class="results" id="s-nav-res" role="listbox" aria-label="Kết quả tìm kiếm" hidden></div>
+  </form>
+  <a class="btn btn-blue account" href="dang-nhap.html">Đăng nhập</a>
+  <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+</header>
+<div class="due-bar" id="due-bar" hidden></div>
+
+<main id="main">
+<section class="page-head wrap" data-reveal>
+    <h1 data-r>Tra cứu học phần</h1>
+    <p class="lead" data-r>Tìm theo mã môn, tên môn hoặc giảng viên. Mỗi học phần có độ khó, khối lượng học, tài liệu và chia sẻ của những người đã học.</p>
+    <p class="sample" data-r>Dữ liệu minh họa, không phải đánh giá thực tế.</p>
+    <div class="toolbar" data-r>
+      <label class="search q course-q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="vh">Lọc học phần</span><input id="course-q" type="search" placeholder="Ví dụ: ENG3051, dịch, tự chọn" autocomplete="off"></label>
+      <label class="field"><span>Khoa</span><select id="course-fac"><option value="">Tất cả</option></select></label>
+      <label class="field"><span>Sắp xếp</span><select id="course-sort"><option value="code">Theo mã</option><option value="rating">Điểm cao trước</option><option value="count">Nhiều đánh giá</option></select></label>
+    </div>
+  </section>
+  <div class="wrap table-wrap">
+    <table class="courses">
+      <caption class="vh">Danh sách học phần</caption>
+      <thead><tr><th scope="col">Mã</th><th scope="col">Học phần</th><th scope="col">Tín chỉ</th><th scope="col">Review</th><th scope="col" class="hide-s">Độ khó</th></tr></thead>
+      <tbody id="course-list"></tbody>
+    </table>
+  </div>
+  <section class="wrap split" id="course-detail-sec" aria-labelledby="cd-title">
+    <div>
+      <h2 id="cd-title">Biên dịch nâng cao</h2>
+      <div id="course-detail"></div>
+    </div>
+    <div id="viet">
+      <div class="remind">
+        <h2>Viết review cho <span id="rv-course">môn này</span></h2>
+        <div id="review-gate" class="gate" hidden><p>Chỉ sinh viên đăng nhập bằng email trường mới viết được review. Bạn chọn hiện tên hoặc ẩn danh.</p><button type="button" class="btn btn-blue">Đăng nhập để viết review</button></div>
+        <form class="form" id="review-form" novalidate>
+          <input type="hidden" name="code" id="rv-code">
+          <fieldset class="stars-in"><legend>Bạn chấm môn này mấy sao?</legend>
+            <input type="radio" name="rating" value="5" id="s5"><label for="s5">5</label>
+            <input type="radio" name="rating" value="4" id="s4"><label for="s4">4</label>
+            <input type="radio" name="rating" value="3" id="s3"><label for="s3">3</label>
+            <input type="radio" name="rating" value="2" id="s2"><label for="s2">2</label>
+            <input type="radio" name="rating" value="1" id="s1"><label for="s1">1</label>
+          </fieldset>
+          <div class="two">
+            <label class="field"><span>Độ khó</span><select name="difficulty"><option>Dễ</option><option selected>Trung bình</option><option>Khó</option></select></label>
+            <label class="field"><span>Khối lượng</span><select name="load"><option>Ít</option><option selected>Vừa</option><option>Khá nhiều</option><option>Nhiều</option></select></label>
+          </div>
+          <label class="field"><span>Bạn học kỳ nào</span><select name="term"><option>HK I 2026–2027</option><option>HK II 2025–2026</option><option>HK I 2025–2026</option><option>HK II 2024–2025</option></select></label>
+          <label class="field"><span>Chia sẻ của bạn</span><textarea name="text" rows="5" placeholder="Bài tập, kiểm tra thế nào? Cần chuẩn bị gì? Mẹo học?"></textarea></label>
+          <label class="check"><input type="checkbox" name="anon" id="rv-anon" checked> Đăng ẩn danh</label>
+          <p class="note">Nói về môn học và cách học, không công kích giảng viên hay ai khác. Ẩn danh với cộng đồng, không ẩn danh với ban kiểm duyệt.</p>
+          <p class="form-err" role="alert"></p>
+          <button class="btn btn-blue" type="submit">Đăng review</button>
+        </form>
+      </div>
+      <img src="assets/ulis-a1.jpg" width="1920" height="1280" loading="lazy" alt="Tòa nhà A1 của Trường Đại học Ngoại ngữ" class="side-img">
+      <p class="cap">Nhà A1, ULIS.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <h2>Thiếu thông tin gì? Báo cho nhóm.</h2>
+      <p>Mỗi góp ý giúp bớt một lần sinh viên phải đi hỏi khắp nơi.</p>
+      <a class="btn" href="mailto:email-cua-nhom@example.com?subject=G%C3%B3p%20%C3%BD%20U-PGEON">Gửi góp ý</a>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://ulis.vnu.edu.vn" rel="noopener" target="_blank">Website chính thức của ULIS</a></li>
+      <li><a href="huong-dan.html">Hướng dẫn sử dụng</a></li>
+      <li><a href="quy-dinh.html">Quy định cộng đồng</a></li>
+      <li><a href="bao-mat.html">Chính sách bảo mật</a></li>
+      <li><a href="mailto:email-cua-nhom@example.com?subject=B%C3%A1o%20l%E1%BB%97i%20U-PGEON">Báo lỗi</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    <p>U-PGEON là dự án do sinh viên phát triển, không phải cổng thông tin chính thức của Trường Đại học Ngoại ngữ – ĐHQGHN.</p>
+    <p>© 2026 Nhóm 21</p>
+  </div>
+  <p class="credits">Ảnh: <a href="https://commons.wikimedia.org/w/index.php?curid=87997426">Trường ĐH Ngoại ngữ – ĐHQGHN</a>, choi kwangmo, CC0; <a href="https://commons.wikimedia.org/wiki/File:Nh%C3%A0_n%E1%BB%99i_b%E1%BB%99_A1.jpg">Nhà A1</a>, Nlngchuong, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ulis.khoaphap2.JPG">Ulis.khoaphap2</a>, ULIS – VNU, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=74494260">Bandaging the leg of a carrier pigeon</a>, Nationaal Archief, CC0; <a href="https://commons.wikimedia.org/wiki/File:NPM-pigeon-post-microfilm-0_260305_10_36_1_r.jpg">Pigeon post microfilm</a>, Northeast Document Conservation Center, public domain; <a href="https://commons.wikimedia.org/wiki/File:Students_in_Hanoi_having_a_study_break.jpg">Students in Hanoi having a study break</a>, Melindapsy, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=89389166">Temple of Literature, Hanoi</a>, xiquinhosilva, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Tất cả qua Wikimedia Commons.</p>
+  <p class="wordmark" aria-hidden="true">U-PGEON</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

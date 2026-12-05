@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn sử dụng · U-PGEON</title>
+<meta name="description" content="Cách tìm thông tin, lưu hạn, viết review, hỏi đáp và theo dõi tín chỉ trên U-PGEON.">
+<meta property="og:title" content="Hướng dẫn sử dụng · U-PGEON">
+<meta property="og:description" content="Cách tìm thông tin, lưu hạn, viết review, hỏi đáp và theo dõi tín chỉ trên U-PGEON.">
+<meta property="og:image" content="assets/ulis-duong.jpg">
+<meta name="theme-color" content="#1f47a8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath fill='%231f47a8' d='M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8z'/%3E%3C/svg%3E">
+</head>
+<body data-page="huong-dan">
+<a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pigeon" viewBox="0 0 64 48"><path fill-rule="evenodd" d="M6 31c5-8 14-12 24-12 4-7 10-11 16-10 5 1 8 5 8 9l6 2-6 2c-1 5-5 10-11 13-7 4-17 5-25 3L4 42l6-8zm41-17.5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM21 25c7-3 15-1 20 6-8 2-15 0-20-6z"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="index.html"><svg aria-hidden="true"><use href="#pigeon"/></svg>U-PGEON</a>
+  <ul class="main-links">
+    <li><a href="thong-bao.html">Thông báo</a></li>
+    <li><details><summary>Học tập</summary><ul>
+      <li><a href="hoc-phan.html">Tra cứu và review học phần</a></li>
+      <li><a href="lo-trinh.html">Lộ trình và tín chỉ</a></li>
+    </ul></details></li>
+    <li><a href="tai-lieu.html">Tài liệu</a></li>
+    <li><a href="hoi-dap.html">Hỏi đáp</a></li>
+    <li class="only-m"><a href="index.html#s-hero">Tìm kiếm</a></li>
+    <li class="only-m"><a class="account" href="dang-nhap.html">Đăng nhập</a></li>
+  </ul>
+  <form class="search nav-search" id="s-nav" role="search">
+    <label class="q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <span class="vh">Tìm trên U-PGEON</span>
+      <input type="search" placeholder="Tìm…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="s-nav-res" aria-autocomplete="list">
+      <kbd title="Nhấn / để tìm">/</kbd></label>
+    <div class="results" id="s-nav-res" role="listbox" aria-label="Kết quả tìm kiếm" hidden></div>
+  </form>
+  <a class="btn btn-blue account" href="dang-nhap.html">Đăng nhập</a>
+  <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+</header>
+<div class="due-bar" id="due-bar" hidden></div>
+
+<main id="main">
+<section class="page-head wrap" data-reveal>
+    <h1 data-r>Hướng dẫn sử dụng</h1>
+    <p class="lead" data-r>Mỗi mục dưới đây là một việc bạn hay làm trên U-PGEON, kèm các bước bấm cụ thể.</p>
+    <p class="sample" data-r>Cập nhật 06/12/2026 · Áp dụng cho bản thử nghiệm.</p>
+  </section>
+  <div class="wrap prose-grid">
+    <nav class="toc" aria-label="Mục lục"><p>Trong trang này</p><ul>
+      <li><a href="#tim-kiem">Tìm kiếm</a></li>
+      <li><a href="#doc-thong-bao">Đọc thông báo</a></li>
+      <li><a href="#luu-han">Lưu hạn và nhận nhắc</a></li>
+      <li><a href="#tra-cuu-hoc-phan">Tra cứu học phần</a></li>
+      <li><a href="#viet-review">Viết review</a></li>
+      <li><a href="#hoi-dap">Hỏi và trả lời</a></li>
+      <li><a href="#tai-lieu">Tìm và gửi tài liệu</a></li>
+      <li><a href="#lo-trinh">Theo dõi tín chỉ</a></li>
+      <li><a href="#goc-cua-toi">Góc của tôi</a></li>
+    </ul></nav>
+    <article class="prose">
+      <h2 id="tim-kiem">Tìm kiếm</h2>
+      <p>Ô tìm kiếm ở trang chủ và trên thanh điều hướng tìm cùng lúc trong môn học, giảng viên, thông báo, tài liệu và hỏi đáp.</p>
+      <ul>
+        <li>Nhấn phím <kbd>/</kbd> ở bất kỳ trang nào để mở ô tìm kiếm.</li>
+        <li>Gõ không dấu vẫn được: “dich nang cao” ra “Biên dịch nâng cao”.</li>
+        <li>Gõ mã học phần, ví dụ ENG3051, để tới thẳng môn đó.</li>
+        <li>Dùng phím mũi tên lên xuống để chọn, Enter để mở, Esc để đóng.</li>
+        <li>Bấm các nút Môn học, Thông báo, Học bổng... dưới ô tìm ở trang chủ để chỉ tìm trong một loại.</li>
+      </ul>
+      <p>Kết quả chia hai nhóm: tin chính thức của trường ở trên, nội dung của sinh viên ở dưới.</p>
+
+      <h2 id="doc-thong-bao">Đọc thông báo</h2>
+      <p>Trang <a href="thong-bao.html">Thông báo</a> xếp tin mới nhất lên đầu. Lọc theo danh mục, hoặc tick “Chỉ tin chính thức”, “Còn hạn”.</p>
+      <ul>
+        <li><b>Thông tin chính thức</b>: do trường ban hành, có link tới văn bản gốc. Luôn đọc văn bản gốc trước khi làm thủ tục.</li>
+        <li><b>Thông tin tham khảo</b>: do nhóm hoặc câu lạc bộ tổng hợp.</li>
+        <li><b>Sắp hết hạn</b>: còn 10 ngày trở xuống.</li>
+      </ul>
+
+      <h2 id="luu-han">Lưu hạn và nhận nhắc</h2>
+      <ol>
+        <li>Ở thông báo có hạn, bấm “Lưu hạn”.</li>
+        <li>Khi một hạn đã lưu còn 3 ngày, đầu mọi trang U-PGEON hiện dòng nhắc.</li>
+        <li>Muốn điện thoại báo, bấm “Thêm vào lịch (.ics)” rồi mở file vừa tải. Google Calendar, lịch iPhone hay Outlook sẽ thêm sự kiện có báo trước 3 ngày và 1 ngày.</li>
+        <li>Thêm hạn riêng (nộp tiểu luận, đăng ký câu lạc bộ) trong Góc của tôi.</li>
+      </ol>
+
+      <h2 id="tra-cuu-hoc-phan">Tra cứu học phần</h2>
+      <p>Trang <a href="hoc-phan.html">Tra cứu học phần</a> có bảng tất cả môn. Lọc theo khoa, sắp theo điểm hay số đánh giá, rồi bấm tên môn để xem chi tiết: điểm review, phân bố số sao, độ khó, khối lượng học, review và tài liệu của môn.</p>
+      <p>Môn có dưới 5 đánh giá chưa hiện điểm, để một hai người không quyết định ấn tượng của cả môn.</p>
+
+      <h2 id="viet-review">Viết review</h2>
+      <ol>
+        <li>Đăng nhập bằng email sinh viên.</li>
+        <li>Mở trang môn học, kéo xuống khung “Viết review”.</li>
+        <li>Chọn số sao, độ khó, khối lượng, học kỳ bạn học, rồi viết chia sẻ (ít nhất 30 ký tự).</li>
+        <li>Chọn đăng ẩn danh hoặc hiện tên, bấm “Đăng review”.</li>
+      </ol>
+      <p>Review có từ ngữ xúc phạm, số điện thoại hay email sẽ bị chặn. Đọc <a href="quy-dinh.html">quy định cộng đồng</a> trước khi viết.</p>
+
+      <h2 id="hoi-dap">Hỏi và trả lời</h2>
+      <ul>
+        <li>Ở <a href="hoi-dap.html">Hỏi đáp</a>, lọc theo chủ đề hoặc trạng thái để xem câu hỏi đã có.</li>
+        <li>Chưa thấy câu trả lời, điền khung “Đặt câu hỏi”: câu hỏi, chủ đề, mô tả thêm.</li>
+        <li>Bấm ▲ cạnh câu trả lời thấy hữu ích. Câu trả lời nhiều bình chọn nổi lên trên.</li>
+        <li>Nếu là người hỏi, bấm “Chọn là câu trả lời đúng” để đánh dấu câu hỏi đã giải đáp.</li>
+      </ul>
+
+      <h2 id="tai-lieu">Tìm và gửi tài liệu</h2>
+      <p>Ở <a href="tai-lieu.html">Kho tài liệu</a>, lọc theo khoa, môn và loại tài liệu. Mỗi tài liệu ghi người đóng góp, ngày cập nhật và nguồn.</p>
+      <p>Muốn gửi tài liệu, điền khung “Đóng góp tài liệu” và tick xác nhận bạn có quyền chia sẻ. Tài liệu chờ duyệt trước khi hiện cho mọi người.</p>
+
+      <h2 id="lo-trinh">Theo dõi tín chỉ</h2>
+      <ol>
+        <li>Mở <a href="lo-trinh.html">Lộ trình</a>, chọn khóa, ngành và học kỳ hiện tại.</li>
+        <li>Bấm “Đánh dấu xong các kỳ trước” rồi bỏ tick những môn bạn chưa qua.</li>
+        <li>Khung bên phải cho biết số tín chỉ đã tích lũy, còn thiếu, và học phần bắt buộc bạn còn nợ.</li>
+      </ol>
+      <p>Chương trình trên trang là bản mẫu. Luôn đối chiếu với khung chương trình chính thức của khoa.</p>
+
+      <h2 id="goc-cua-toi">Góc của tôi</h2>
+      <p>Sau khi đăng nhập, nút trên thanh điều hướng đổi thành “Góc của tôi”. Ở đây bạn sửa tên hiển thị, đặt mặc định ẩn danh, xem hạn đã lưu, review, câu hỏi, tài liệu đã gửi, xóa lịch sử tìm kiếm, đăng xuất hoặc xóa toàn bộ dữ liệu.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <h2>Thiếu thông tin gì? Báo cho nhóm.</h2>
+      <p>Mỗi góp ý giúp bớt một lần sinh viên phải đi hỏi khắp nơi.</p>
+      <a class="btn" href="mailto:email-cua-nhom@example.com?subject=G%C3%B3p%20%C3%BD%20U-PGEON">Gửi góp ý</a>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://ulis.vnu.edu.vn" rel="noopener" target="_blank">Website chính thức của ULIS</a></li>
+      <li><a href="huong-dan.html" aria-current="page">Hướng dẫn sử dụng</a></li>
+      <li><a href="quy-dinh.html">Quy định cộng đồng</a></li>
+      <li><a href="bao-mat.html">Chính sách bảo mật</a></li>
+      <li><a href="mailto:email-cua-nhom@example.com?subject=B%C3%A1o%20l%E1%BB%97i%20U-PGEON">Báo lỗi</a></li>
+    </ul>
+  </div>
+  <div class="foot-legal">
+    <p>U-PGEON là dự án do sinh viên phát triển, không phải cổng thông tin chính thức của Trường Đại học Ngoại ngữ – ĐHQGHN.</p>
+    <p>© 2026 Nhóm 21</p>
+  </div>
+  <p class="credits">Ảnh: <a href="https://commons.wikimedia.org/w/index.php?curid=87997426">Trường ĐH Ngoại ngữ – ĐHQGHN</a>, choi kwangmo, CC0; <a href="https://commons.wikimedia.org/wiki/File:Nh%C3%A0_n%E1%BB%99i_b%E1%BB%99_A1.jpg">Nhà A1</a>, Nlngchuong, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Ulis.khoaphap2.JPG">Ulis.khoaphap2</a>, ULIS – VNU, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=74494260">Bandaging the leg of a carrier pigeon</a>, Nationaal Archief, CC0; <a href="https://commons.wikimedia.org/wiki/File:NPM-pigeon-post-microfilm-0_260305_10_36_1_r.jpg">Pigeon post microfilm</a>, Northeast Document Conservation Center, public domain; <a href="https://commons.wikimedia.org/wiki/File:Students_in_Hanoi_having_a_study_break.jpg">Students in Hanoi having a study break</a>, Melindapsy, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/w/index.php?curid=89389166">Temple of Literature, Hanoi</a>, xiquinhosilva, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Tất cả qua Wikimedia Commons.</p>
+  <p class="wordmark" aria-hidden="true">U-PGEON</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

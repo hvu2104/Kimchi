@@ -1,0 +1,39 @@
+<!-- title: Kho tài liệu · U-PGEON | desc: Slide, đề cương, đề thi tham khảo, tài liệu ôn tập của sinh viên ULIS, có ghi người đóng góp và nguồn. | nav: tai-lieu -->
+  <section class="page-head wrap" data-reveal>
+    <h1 data-r>Kho tài liệu</h1>
+    <p class="lead" data-r>Slide, đề cương, đề thi tham khảo, tài liệu ôn tập và từ điển. Mỗi tài liệu ghi rõ người đóng góp, ngày cập nhật và nguồn. Kho chỉ nhận tài liệu được phép chia sẻ.</p>
+    <p class="sample" data-r>Dữ liệu mẫu để minh họa giao diện.</p>
+    <div class="toolbar" data-r>
+      <label class="q course-q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="vh">Lọc tài liệu</span><input id="doc-q" type="search" placeholder="Tên tài liệu, môn, người đóng góp" autocomplete="off"></label>
+      <label class="field"><span>Khoa</span><select id="doc-fac"><option value="">Tất cả</option></select></label>
+      <label class="field"><span>Môn</span><select id="doc-course"><option value="">Tất cả</option></select></label>
+      <label class="field"><span>Loại</span><select id="doc-type"><option value="">Tất cả</option></select></label>
+      <button type="button" class="link-btn" id="doc-reset">Bỏ lọc</button>
+    </div>
+  </section>
+  <div class="wrap inner-grid">
+    <div class="main">
+      <p class="count" id="doc-count" aria-live="polite"></p>
+      <ul class="doc-list" id="doc-list"></ul>
+    </div>
+    <aside id="gop">
+      <img src="assets/van-mieu.jpg" width="1920" height="1282" loading="lazy" alt="Nhà bia trong Văn Miếu – Quốc Tử Giám">
+      <p class="cap">Văn Miếu – Quốc Tử Giám, Hà Nội.</p>
+      <div class="remind">
+        <h2>Đóng góp tài liệu</h2>
+        <div id="doc-gate" class="gate" hidden><p>Đăng nhập bằng email sinh viên để gửi tài liệu.</p><button type="button" class="btn btn-blue">Đăng nhập</button></div>
+        <form class="form" id="doc-form" novalidate>
+          <label class="field"><span>Tên tài liệu</span><input name="title" required></label>
+          <label class="field"><span>Môn học</span><select name="course" id="gd-course"></select></label>
+          <label class="field"><span>Loại</span><select name="type" id="gd-type"></select></label>
+          <label class="field"><span>Mô tả ngắn</span><textarea name="desc" rows="3" placeholder="Tài liệu gồm những gì, dùng cho phần nào của môn"></textarea></label>
+          <label class="field"><span>Nguồn</span><input name="src" placeholder="Tự soạn, phát tại lớp, giảng viên cho phép..."></label>
+          <label class="check"><input type="checkbox" name="allowed"> Tôi có quyền chia sẻ tài liệu này</label>
+          <p class="form-err" role="alert"></p>
+          <button class="btn btn-blue" type="submit">Gửi để duyệt</button>
+          <p class="note">Tài liệu chờ ban kiểm duyệt xem trước khi hiện cho mọi người. Đọc <a href="quy-dinh.html#tai-lieu-va-ban-quyen">quy định về bản quyền</a>.</p>
+        </form>
+      </div>
+    </aside>
+  </div>

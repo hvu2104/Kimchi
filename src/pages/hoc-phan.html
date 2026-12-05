@@ -1,0 +1,53 @@
+<!-- title: Tra cứu học phần · U-PGEON | desc: Tra cứu học phần ULIS: mã môn, tín chỉ, độ khó, khối lượng học và review của sinh viên. | nav: hoc-phan -->
+  <section class="page-head wrap" data-reveal>
+    <h1 data-r>Tra cứu học phần</h1>
+    <p class="lead" data-r>Tìm theo mã môn, tên môn hoặc giảng viên. Mỗi học phần có độ khó, khối lượng học, tài liệu và chia sẻ của những người đã học.</p>
+    <p class="sample" data-r>Dữ liệu minh họa, không phải đánh giá thực tế.</p>
+    <div class="toolbar" data-r>
+      <label class="search q course-q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="vh">Lọc học phần</span><input id="course-q" type="search" placeholder="Ví dụ: ENG3051, dịch, tự chọn" autocomplete="off"></label>
+      <label class="field"><span>Khoa</span><select id="course-fac"><option value="">Tất cả</option></select></label>
+      <label class="field"><span>Sắp xếp</span><select id="course-sort"><option value="code">Theo mã</option><option value="rating">Điểm cao trước</option><option value="count">Nhiều đánh giá</option></select></label>
+    </div>
+  </section>
+  <div class="wrap table-wrap">
+    <table class="courses">
+      <caption class="vh">Danh sách học phần</caption>
+      <thead><tr><th scope="col">Mã</th><th scope="col">Học phần</th><th scope="col">Tín chỉ</th><th scope="col">Review</th><th scope="col" class="hide-s">Độ khó</th></tr></thead>
+      <tbody id="course-list"></tbody>
+    </table>
+  </div>
+  <section class="wrap split" id="course-detail-sec" aria-labelledby="cd-title">
+    <div>
+      <h2 id="cd-title">Biên dịch nâng cao</h2>
+      <div id="course-detail"></div>
+    </div>
+    <div id="viet">
+      <div class="remind">
+        <h2>Viết review cho <span id="rv-course">môn này</span></h2>
+        <div id="review-gate" class="gate" hidden><p>Chỉ sinh viên đăng nhập bằng email trường mới viết được review. Bạn chọn hiện tên hoặc ẩn danh.</p><button type="button" class="btn btn-blue">Đăng nhập để viết review</button></div>
+        <form class="form" id="review-form" novalidate>
+          <input type="hidden" name="code" id="rv-code">
+          <fieldset class="stars-in"><legend>Bạn chấm môn này mấy sao?</legend>
+            <input type="radio" name="rating" value="5" id="s5"><label for="s5">5</label>
+            <input type="radio" name="rating" value="4" id="s4"><label for="s4">4</label>
+            <input type="radio" name="rating" value="3" id="s3"><label for="s3">3</label>
+            <input type="radio" name="rating" value="2" id="s2"><label for="s2">2</label>
+            <input type="radio" name="rating" value="1" id="s1"><label for="s1">1</label>
+          </fieldset>
+          <div class="two">
+            <label class="field"><span>Độ khó</span><select name="difficulty"><option>Dễ</option><option selected>Trung bình</option><option>Khó</option></select></label>
+            <label class="field"><span>Khối lượng</span><select name="load"><option>Ít</option><option selected>Vừa</option><option>Khá nhiều</option><option>Nhiều</option></select></label>
+          </div>
+          <label class="field"><span>Bạn học kỳ nào</span><select name="term"><option>HK I 2026–2027</option><option>HK II 2025–2026</option><option>HK I 2025–2026</option><option>HK II 2024–2025</option></select></label>
+          <label class="field"><span>Chia sẻ của bạn</span><textarea name="text" rows="5" placeholder="Bài tập, kiểm tra thế nào? Cần chuẩn bị gì? Mẹo học?"></textarea></label>
+          <label class="check"><input type="checkbox" name="anon" id="rv-anon" checked> Đăng ẩn danh</label>
+          <p class="note">Nói về môn học và cách học, không công kích giảng viên hay ai khác. Ẩn danh với cộng đồng, không ẩn danh với ban kiểm duyệt.</p>
+          <p class="form-err" role="alert"></p>
+          <button class="btn btn-blue" type="submit">Đăng review</button>
+        </form>
+      </div>
+      <img src="assets/ulis-a1.jpg" width="1920" height="1280" loading="lazy" alt="Tòa nhà A1 của Trường Đại học Ngoại ngữ" class="side-img">
+      <p class="cap">Nhà A1, ULIS.</p>
+    </div>
+  </section>

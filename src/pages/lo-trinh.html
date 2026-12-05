@@ -1,0 +1,21 @@
+<!-- title: Lộ trình và tín chỉ · U-PGEON | desc: Theo dõi tín chỉ đã tích lũy và các học phần cần học theo từng học kỳ. | nav: lo-trinh -->
+  <section class="page-head wrap" data-reveal>
+    <h1 data-r>Lộ trình và tín chỉ</h1>
+    <p class="lead" data-r>Chọn khóa, ngành và học kỳ hiện tại, rồi đánh dấu các học phần đã qua. Trang tính số tín chỉ còn thiếu và nhắc học phần bắt buộc bạn còn nợ.</p>
+    <p class="sample" data-r>Chương trình mẫu để minh họa, không phải chương trình đào tạo chính thức của ULIS. Đối chiếu với khung chương trình của khoa.</p>
+    <div class="toolbar" data-r>
+      <label class="field"><span>Khóa</span><select id="pl-cohort"></select></label>
+      <label class="field"><span>Ngành</span><select id="pl-major"></select></label>
+      <label class="field"><span>Học kỳ hiện tại</span><select id="pl-term"></select></label>
+      <button type="button" class="btn-sm" id="pl-auto">Đánh dấu xong các kỳ trước</button>
+      <button type="button" class="link-btn" id="pl-clear">Bỏ đánh dấu</button>
+    </div>
+  </section>
+  <div class="wrap inner-grid">
+    <div class="main"><div class="plan" id="plan"></div></div>
+    <aside>
+      <div class="remind summary" id="pl-sum" aria-live="polite"></div>
+      <img src="assets/ulis-a1.jpg" width="1920" height="1280" loading="lazy" alt="Tòa nhà A1 của Trường Đại học Ngoại ngữ" class="side-img">
+      <p class="cap">Nhà A1, ULIS.</p>
+    </aside>
+  </div>

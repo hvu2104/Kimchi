@@ -1,0 +1,61 @@
+<!-- title: Góc của tôi · U-PGEON | desc: Hồ sơ, hạn đã lưu, review và câu hỏi của bạn trên U-PGEON. | nav: ca-nhan -->
+  <section class="page-head wrap" data-reveal>
+    <h1 data-r>Góc của tôi</h1>
+    <p class="lead" data-r>Hồ sơ, hạn cần nhớ, review và câu hỏi của bạn ở cùng một chỗ.</p>
+    <p class="sample" data-r>Bản thử nghiệm chưa có máy chủ: mọi thứ ở đây chỉ lưu trên trình duyệt này.</p>
+  </section>
+
+  <div class="wrap gate big-gate" id="me-gate" hidden>
+    <p>Bạn chưa đăng nhập. Đăng nhập bằng email sinh viên để lưu hạn, viết review và đặt câu hỏi.</p>
+    <a class="btn btn-blue" href="dang-nhap.html?next=ca-nhan.html">Đăng nhập</a>
+  </div>
+
+  <div class="wrap me" id="me">
+    <section class="me-card" aria-labelledby="h-profile">
+      <h2 id="h-profile">Hồ sơ</h2>
+      <p class="me-name" id="me-name"></p>
+      <p class="muted"><span id="me-email"></span> · tham gia <span id="me-joined"></span> · chưa xác minh qua email (bản thử nghiệm)</p>
+      <form class="form" id="profile-form" novalidate>
+        <label class="field"><span>Tên hiển thị</span><input name="name" autocomplete="nickname"></label>
+        <label class="check"><input type="checkbox" name="anon"> Mặc định đăng ẩn danh</label>
+        <p class="form-err" role="alert"></p>
+        <button class="btn btn-blue" type="submit">Lưu hồ sơ</button>
+      </form>
+    </section>
+
+    <section class="me-card wide" id="han" aria-labelledby="h-due">
+      <h2 id="h-due">Hạn đã lưu</h2>
+      <p class="muted">Trang nhắc ở đầu mọi trang khi còn 3 ngày. Tải file .ics để lịch điện thoại báo trước 3 ngày và 1 ngày.</p>
+      <ul class="me-list" id="due-list"></ul>
+      <button type="button" class="btn-sm" id="due-all">Tải tất cả hạn còn mở (.ics)</button>
+      <form class="form inline-form" id="due-form" novalidate>
+        <label class="field"><span>Thêm hạn riêng</span><input name="title" placeholder="Ví dụ: Nộp tiểu luận Ngữ nghĩa học"></label>
+        <label class="field"><span>Ngày</span><input name="due" type="date"></label>
+        <button class="btn btn-blue" type="submit">Thêm</button>
+        <p class="form-err" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="me-card" aria-labelledby="h-rv">
+      <h2 id="h-rv">Review của tôi</h2>
+      <ul class="me-list" id="my-reviews"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-q">
+      <h2 id="h-q">Câu hỏi của tôi</h2>
+      <ul class="me-list" id="my-questions"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-d">
+      <h2 id="h-d">Tài liệu đã gửi</h2>
+      <ul class="me-list" id="my-docs"></ul>
+    </section>
+    <section class="me-card" aria-labelledby="h-data">
+      <h2 id="h-data">Dữ liệu và tài khoản</h2>
+      <p class="muted">Lịch sử tìm kiếm: <span id="my-recent"></span></p>
+      <div class="row-act">
+        <button type="button" class="btn-sm ghost" id="clear-recent">Xóa lịch sử tìm kiếm</button>
+        <button type="button" class="btn-sm ghost" id="logout">Đăng xuất</button>
+        <button type="button" class="btn-sm danger" id="wipe">Xóa toàn bộ dữ liệu</button>
+      </div>
+      <p class="note">Xem <a href="bao-mat.html">chính sách bảo mật</a> để biết U-PGEON lưu gì.</p>
+    </section>
+  </div>

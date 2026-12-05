@@ -1,0 +1,36 @@
+<!-- title: Hỏi đáp · U-PGEON | desc: Hỏi và trả lời về đăng ký học phần, quy chế, học bổng và kinh nghiệm học tập ở ULIS. | nav: hoi-dap -->
+  <section class="page-head wrap" data-reveal>
+    <h1 data-r>Hỏi đáp</h1>
+    <p class="lead" data-r>Hỏi điều bạn chưa tìm thấy, trả lời điều bạn đã biết. Câu trả lời được bình chọn nhiều nổi lên đầu, người hỏi đánh dấu khi đã được giải đáp.</p>
+    <p class="sample" data-r>Dữ liệu mẫu để minh họa giao diện.</p>
+    <div class="filter" id="q-topics" aria-label="Lọc theo chủ đề" data-r></div>
+    <div class="toolbar" data-r>
+      <label class="q course-q"><svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="vh">Lọc câu hỏi</span><input id="q-q" type="search" placeholder="Tìm trong câu hỏi" autocomplete="off"></label>
+      <label class="field"><span>Trạng thái</span><select id="q-status"><option value="">Tất cả</option><option value="solved">Đã giải đáp</option><option value="open">Đang thảo luận</option></select></label>
+      <label class="field"><span>Sắp xếp</span><select id="q-sort"><option value="new">Mới nhất</option><option value="answers">Nhiều trả lời</option></select></label>
+    </div>
+  </section>
+  <div class="wrap inner-grid">
+    <div class="main">
+      <div id="q-view" hidden></div>
+      <p class="count" id="q-count" aria-live="polite"></p>
+      <ul class="q-list" id="q-list"></ul>
+    </div>
+    <aside id="hoi">
+      <div class="remind">
+        <h2>Đặt câu hỏi</h2>
+        <div id="ask-gate" class="gate" hidden><p>Đăng nhập bằng email sinh viên để đặt câu hỏi. Ai cũng đọc được mà không cần đăng nhập.</p><button type="button" class="btn btn-blue">Đăng nhập</button></div>
+        <form class="form" id="ask-form" novalidate>
+          <label class="field"><span>Câu hỏi</span><input name="title" placeholder="Ví dụ: Học cải thiện có tính học phí không?"></label>
+          <label class="field"><span>Chủ đề</span><select name="topic" id="ask-topic"></select></label>
+          <label class="field"><span>Nói rõ hơn</span><textarea name="body" rows="4" placeholder="Bạn đã tìm ở đâu, đang vướng chỗ nào"></textarea></label>
+          <label class="check"><input type="checkbox" name="anon" id="ask-anon" checked> Hỏi ẩn danh</label>
+          <p class="form-err" role="alert"></p>
+          <button class="btn btn-blue" type="submit">Đăng câu hỏi</button>
+        </form>
+      </div>
+      <img src="assets/sinh-vien-ho-guom.jpg" width="1920" height="1280" loading="lazy" alt="Hai bạn trẻ ngồi bên Hồ Gươm, phía xa là cầu Thê Húc" class="side-img">
+      <p class="cap">Nghỉ giữa giờ ôn bài bên Hồ Gươm.</p>
+    </aside>
+  </div>
