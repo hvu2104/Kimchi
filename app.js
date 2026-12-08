@@ -120,7 +120,7 @@
     const idx = [
       ...UP.courses.map(c => { const s = stats(c); return { cat: "course", label: "Môn học", title: c.name, meta: `${c.code} · ${c.credits} tín chỉ · ` + (s.rating ? `${vn(s.rating)}/5 (${s.count} đánh giá)` : "chưa đủ đánh giá"), text: `${c.code} ${c.tags.join(" ")} ${c.faculty}`, href: `hoc-phan.html#${c.code}`, official: false }; }),
       ...[...new Set(UP.courses.map(c => c.teacher))].map(t => ({ cat: "teacher", label: "Giảng viên", title: t, meta: "Phụ trách " + UP.courses.filter(c => c.teacher === t).map(c => c.name).join(", "), text: UP.courses.filter(c => c.teacher === t).map(c => c.code).join(" "), href: `hoc-phan.html?gv=${encodeURIComponent(t)}`, official: false })),
-      ...UP.notices.map(n => ({ cat: n.cat === "Học bổng" ? "scholarship" : "notice", label: n.cat === "Học bổng" ? "Học bổng" : "Thông báo", title: n.title, meta: `${n.unit} · ${fmt(n.date)}`, text: n.cat + " " + n.body, href: `thong-bao.html#${n.id}`, official: n.kind === "official" })),
+      ...UP.notices.map(n => ({ cat: "notice", label: n.cat === "Học bổng" ? "Học bổng" : "Thông báo", title: n.title, meta: `${n.unit} · ${fmt(n.date)}`, text: n.cat + " " + n.body, href: `thong-bao.html#${n.id}`, official: n.kind === "official" })),
       ...allDocs().map(d => ({ cat: "doc", label: "Tài liệu", title: d.title, meta: `${d.type} · ${courseName(d.course)}`, text: `${d.course} ${courseName(d.course)} ${d.desc}`, href: `tai-lieu.html#${d.id}`, official: false })),
       ...allQuestions().map(q => ({ cat: "qa", label: "Hỏi đáp", title: q.title, meta: `${q.topic} · ${q.answers.length} trả lời` + (q.solved ? " · đã giải đáp" : ""), text: q.topic + " " + q.body, href: `hoi-dap.html#${q.id}`, official: false }))
     ];
@@ -512,6 +512,19 @@
       location.href = safeNext;
     });
   }
+
+  // ---------- Đăng ký trải nghiệm (trang chủ) ----------
+  const rf = $("#reg-form");
+  if (rf) rf.addEventListener("submit", e => {
+    e.preventDefault();
+    const name = rf.name.value.trim(), email = rf.email.value.trim().toLowerCase();
+    const list = store.get("signups", []);
+    const err = name.length < 2 ? "Nhập họ và tên (ít nhất 2 ký tự)." : !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email) ? "Email chưa đúng định dạng." : !rf.agree.checked ? "Vui lòng tích vào ô đồng ý tham gia." : list.some(x => x.email === email) ? "Email này đã đăng ký." : moderate(name, 2);
+    if (!showErr(rf, err)) return;
+    store.set("signups", [...list, { name, email, date: todayISO() }]);
+    rf.reset();
+    const ok = $("#reg-ok"); ok.textContent = `Cảm ơn ${name}, bạn đã đăng ký thành công. Nhóm sẽ gửi thông tin tới ${email}.`; ok.hidden = false;
+  });
 
   // ---------- Góc cá nhân ----------
   const me = $("#me");

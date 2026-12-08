@@ -44,11 +44,11 @@ window.UP = {
         { rating: 3, difficulty: "Khó", load: "Nhiều", text: "Nhiều lý thuyết, bài tiểu luận cuối kỳ phải có ví dụ đối chiếu Anh – Việt tự thu thập. Bắt đầu gom ví dụ từ giữa kỳ.", who: "Ẩn danh", term: "HK I 2025–2026" }
       ] },
     { code: "VLC1001", name: "Tiếng Việt thực hành", credits: 2, faculty: "Bộ môn Việt ngữ", teacher: "Bộ môn Việt ngữ", difficulty: "Dễ", load: "Ít", dist: [6, 8, 4, 1, 0], updated: "2026-09-18", tags: ["tự chọn", "dễ", "đại cương"], reviews: [] },
-    { code: "JPN2005", name: "Văn hóa Nhật Bản", credits: 2, faculty: "Khoa Nhật", teacher: "Khoa Nhật", difficulty: "Dễ", load: "Vừa", dist: [8, 3, 1, 0, 0], updated: "2026-10-05", tags: ["tự chọn", "văn hóa"],
+    { code: "JPN2005", name: "Đất nước học Nhật Bản", credits: 2, faculty: "Khoa Nhật", teacher: "Khoa Nhật", difficulty: "Dễ", load: "Vừa", dist: [8, 3, 1, 0, 0], updated: "2026-10-05", tags: ["tự chọn", "văn hóa"],
       reviews: [
         { rating: 5, difficulty: "Dễ", load: "Vừa", text: "Môn tự chọn nhẹ nhàng, thuyết trình nhóm về một lễ hội. Hợp với ai muốn thêm tín chỉ mà không quá áp lực.", who: "Hà My", term: "HK II 2025–2026" }
       ] },
-    { code: "INE1050", name: "Kinh tế vi mô", credits: 3, faculty: "Giảng viên thỉnh giảng", teacher: "Giảng viên thỉnh giảng", difficulty: "Khó", load: "Khá nhiều", dist: [5, 12, 11, 6, 3], updated: "2026-11-11", tags: ["kinh tế", "tự chọn"], reviews: [] },
+    { code: "INE1050", name: "Lịch sử giao thương các nước Đông Á", credits: 3, faculty: "Giảng viên thỉnh giảng", teacher: "Giảng viên thỉnh giảng", difficulty: "Khó", load: "Khá nhiều", dist: [5, 12, 11, 6, 3], updated: "2026-11-11", tags: ["lịch sử", "Đông Á", "tự chọn"], reviews: [] },
     { code: "FRE3012", name: "Văn học Pháp thế kỷ XX", credits: 3, faculty: "Khoa Pháp", teacher: "Khoa Pháp", difficulty: "Chưa rõ", load: "Chưa rõ", dist: [1, 1, 1, 0, 0], updated: "2026-10-01", tags: ["văn học"], reviews: [] },
     { code: "PHI1006", name: "Triết học Mác – Lênin", credits: 3, faculty: "Khoa Lý luận chính trị", teacher: "Khoa Lý luận chính trị", difficulty: "Trung bình", load: "Vừa", dist: [10, 21, 17, 5, 2], updated: "2026-09-25", tags: ["đại cương", "bắt buộc"], reviews: [] }
   ],
@@ -60,7 +60,7 @@ window.UP = {
     { id: "d-kt-tn", title: "Bảng thuật ngữ kinh tế Anh – Việt", type: "Từ điển, tài nguyên ngoại ngữ", course: "INE1050", faculty: "Giảng viên thỉnh giảng", by: "Nhóm ôn thi K58", date: "2026-05-30", src: "Tự biên soạn", desc: "Khoảng 400 thuật ngữ vi mô, xếp theo chương của giáo trình." },
     { id: "d-dc-on", title: "Tổng hợp bài ôn Ngôn ngữ học đối chiếu", type: "Tài liệu ôn tập", course: "ENG3040", faculty: "Khoa Anh", by: "Ẩn danh (đã xác minh)", date: "2026-11-21", src: "Tự biên soạn", desc: "Tóm tắt từng chương kèm ví dụ đối chiếu Anh – Việt và câu hỏi tự luyện." },
     { id: "d-dl-dc", title: "Đề cương Dẫn luận ngôn ngữ học", type: "Đề cương", course: "ENG2020", faculty: "Khoa Anh", by: "Ban học tập lớp QH2024", date: "2026-09-08", src: "Phát tại lớp, tuần 1", desc: "Lịch học, bài đọc bắt buộc theo tuần và tiêu chí chấm tiểu luận." },
-    { id: "d-jp-slide", title: "Slide Văn hóa Nhật Bản: lễ hội bốn mùa", type: "Slide bài giảng", course: "JPN2005", faculty: "Khoa Nhật", by: "Hà My", date: "2026-10-14", src: "Giảng viên cho phép chia sẻ", desc: "Phần trình bày về các lễ hội theo mùa, dùng cho bài thuyết trình nhóm." },
+    { id: "d-jp-slide", title: "Slide Đất nước học Nhật Bản: lễ hội bốn mùa", type: "Slide bài giảng", course: "JPN2005", faculty: "Khoa Nhật", by: "Hà My", date: "2026-10-14", src: "Giảng viên cho phép chia sẻ", desc: "Phần trình bày về các lễ hội theo mùa, dùng cho bài thuyết trình nhóm." },
     { id: "d-tr-on", title: "Đề cương ôn tập Triết học Mác – Lênin", type: "Tài liệu ôn tập", course: "PHI1006", faculty: "Khoa Lý luận chính trị", by: "Liên chi đoàn Khoa Anh", date: "2026-12-01", src: "Tự biên soạn từ giáo trình", desc: "Hệ thống câu hỏi tự luận theo chương, có dàn ý trả lời ngắn." }
   ],
 
@@ -81,7 +81,7 @@ window.UP = {
       ] },
     { id: "q4", title: "Môn tự chọn nào ít bài tập mà vẫn học được nhiều?", topic: "Đăng ký học phần", date: "2026-11-18", by: "Ẩn danh", body: "Kỳ này mình cần thêm 2 tín chỉ tự chọn. Muốn học môn có ích chứ không chỉ để đủ tín.", solved: false,
       answers: [
-        { id: "q4a1", by: "Hà My", date: "2026-11-18", votes: 5, text: "Văn hóa Nhật Bản: thuyết trình nhóm một lần, còn lại nghe giảng và thảo luận. Học vui mà biết thêm nhiều." },
+        { id: "q4a1", by: "Hà My", date: "2026-11-18", votes: 5, text: "Đất nước học Nhật Bản: thuyết trình nhóm một lần, còn lại nghe giảng và thảo luận. Học vui mà biết thêm nhiều." },
         { id: "q4a2", by: "Ẩn danh", date: "2026-11-19", votes: 2, text: "Tiếng Việt thực hành nhẹ, giúp viết báo cáo và email tốt hơn. Hợp với năm nhất." }
       ] },
     { id: "q5", title: "Đăng ký tình nguyện viên ngày hội việc làm ở đâu?", topic: "Hoạt động sinh viên", date: "2026-11-21", by: "Ẩn danh", body: "Mình muốn làm tình nguyện viên để lấy điểm rèn luyện, không thấy link đăng ký.", solved: false,
@@ -100,8 +100,8 @@ window.UP = {
       name: "Ngôn ngữ Anh", total: 129,
       terms: [
         [["PHI1006", "Triết học Mác – Lênin", 3, "Bắt buộc"], ["VLC1001", "Tiếng Việt thực hành", 2, "Bắt buộc"], ["ENG1011", "Nghe – Nói 1", 3, "Bắt buộc"], ["ENG1012", "Đọc – Viết 1", 3, "Bắt buộc"], ["ENG1020", "Ngữ pháp tiếng Anh", 3, "Bắt buộc"], ["FLF1001", "Nhập môn ngành ngôn ngữ", 2, "Bắt buộc"]],
-        [["PEC1008", "Kinh tế chính trị Mác – Lênin", 2, "Bắt buộc"], ["ENG1021", "Nghe – Nói 2", 3, "Bắt buộc"], ["ENG1022", "Đọc – Viết 2", 3, "Bắt buộc"], ["ENG2011", "Ngữ âm học tiếng Anh", 3, "Bắt buộc"], ["INE1050", "Kinh tế vi mô", 3, "Tự chọn"], ["HIS1001", "Lịch sử văn minh thế giới", 3, "Bắt buộc"]],
-        [["PHI1002", "Chủ nghĩa xã hội khoa học", 2, "Bắt buộc"], ["ENG2020", "Dẫn luận ngôn ngữ học", 3, "Bắt buộc"], ["ENG2031", "Nghe – Nói 3", 3, "Bắt buộc"], ["ENG2032", "Đọc – Viết 3", 3, "Bắt buộc"], ["ENG2040", "Văn hóa Anh – Mỹ", 3, "Bắt buộc"], ["JPN2005", "Văn hóa Nhật Bản", 2, "Tự chọn"]],
+        [["PEC1008", "Kinh tế chính trị Mác – Lênin", 2, "Bắt buộc"], ["ENG1021", "Tiếng Anh học thuật", 3, "Bắt buộc"], ["ENG1022", "Tiếng Anh xã hội", 3, "Bắt buộc"], ["ENG2011", "Ngữ âm học tiếng Anh", 3, "Bắt buộc"], ["INE1050", "Lịch sử giao thương các nước Đông Á", 3, "Tự chọn"], ["HIS1001", "Lịch sử văn minh thế giới", 3, "Bắt buộc"]],
+        [["PHI1002", "Chủ nghĩa xã hội khoa học", 2, "Bắt buộc"], ["ENG2020", "Dẫn luận ngôn ngữ học", 3, "Bắt buộc"], ["ENG2031", "Phiên dịch", 3, "Bắt buộc"], ["ENG2032", "Biên dịch", 3, "Bắt buộc"], ["ENG2040", "Đất nước học Anh – Mỹ", 3, "Bắt buộc"], ["JPN2005", "Đất nước học Nhật Bản", 2, "Tự chọn"]],
         [["HIS1002", "Lịch sử Đảng Cộng sản Việt Nam", 2, "Bắt buộc"], ["ENG2050", "Hình thái học – Cú pháp học", 3, "Bắt buộc"], ["ENG2041", "Nghe – Nói 4", 3, "Bắt buộc"], ["ENG2042", "Đọc – Viết 4", 3, "Bắt buộc"], ["ENG2060", "Văn học Anh", 3, "Bắt buộc"], ["FLF2001", "Ngoại ngữ hai, học phần 1", 2, "Bắt buộc"]],
         [["POL1001", "Tư tưởng Hồ Chí Minh", 2, "Bắt buộc"], ["ENG3011", "Lý thuyết dịch", 3, "Bắt buộc"], ["ENG3021", "Phiên dịch 1", 3, "Bắt buộc"], ["ENG3030", "Ngữ nghĩa học", 3, "Bắt buộc"], ["FLF2002", "Ngoại ngữ hai, học phần 2", 3, "Bắt buộc"], ["ENG3035", "Tiếng Anh thương mại", 3, "Tự chọn"]],
         [["ENG3040", "Ngôn ngữ học đối chiếu", 3, "Bắt buộc"], ["ENG3051", "Biên dịch nâng cao", 3, "Bắt buộc"], ["ENG3022", "Phiên dịch 2", 3, "Bắt buộc"], ["ENG3060", "Diễn ngôn học", 3, "Tự chọn"], ["FLF2003", "Ngoại ngữ hai, học phần 3", 3, "Bắt buộc"], ["ENG3070", "Kỹ năng thuyết trình", 1, "Tự chọn"]],

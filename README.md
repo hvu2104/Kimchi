@@ -57,7 +57,7 @@ python tools/check_links.py
 ## Cần làm trước khi ra mắt thật
 
 - Thay toàn bộ dữ liệu mẫu trong `data.js` (thông báo, mã học phần, review, tài liệu, câu hỏi, chương trình 129 tín chỉ) bằng dữ liệu thật.
-- Thay email giữ chỗ `email-cua-nhom@example.com` trong `src/` bằng email của nhóm.
+- Email liên hệ của nhóm (kimchi0306lc@gmail.com) nằm trong `src/layout.html`, `src/pages/index.html`, `bao-mat.html`, `quy-dinh.html`.
 - Làm máy chủ để: gửi email xác minh khi đăng nhập, lưu review và câu hỏi cho mọi người cùng thấy, duyệt tài liệu và xử lý báo cáo, gửi email nhắc hạn. Hiện các việc này chỉ diễn ra trên trình duyệt của từng người.
 - Bộ lọc từ ngữ trong `app.js` (`BAD`) mới có danh sách ngắn, ban kiểm duyệt vẫn cần xem tay.
 
